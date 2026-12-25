@@ -8,19 +8,26 @@ so right now it can only play out.
 
 ## Bill of Materials (BOM)
 
-| # | Component | Qty | Est. Unit (USD) | Est. Total (USD) | Online Link |
-| :-: | :--- | :-: | :-: | :-: | :-: |
-| 1 | ESP32-S3 development board | 1 | $5.50 | $5.50 | [link](https://www.adafruit.com/product/5364) |
-| 2 | INMP441 microphone module | 1 | $2.00 | $2.00 | [link](https://www.amazon.com/dp/B0C1C64R8S?th=1) |
-| 3 | MAX9814 microphone amplifier | 1 | $3.00 | $3.00 | [link](https://www.adafruit.com/product/1713) |
-| 4 | Audio amplifier module (MAX98357A) | 1 | $2.50 | $2.50 | [link](https://www.adafruit.com/product/3006) |
-| 5 | 3W speaker | 1 | $2.50 | $2.50 | [link](https://www.adafruit.com/product/1314) |
-| 6 | Pololu S13V30F5 voltage regulator | 1 | $14.95 | $14.95 | [link](https://www.pololu.com/product/4082) |
-| 7 | NiMH battery pack | 1 | $8.00 | $8.00 | [link](https://www.pololu.com/product/2221) |
-| 8 | Nidec CAS-120A1 switch | 1 | $0.80 | $0.80 | [link](https://www.lcsc.com/product-detail/C22401620.html?s_z=n_q_CAS-120A1) |
-| 9 | Push buttons | 2 | $0.25 | $0.50 | [link](https://www.adafruit.com/product/367) |
-| 10 | MF-RHT200 resettable fuse | 1 | $0.50 | $0.50 | [link](https://www.lcsc.com/product-detail/C3762533.html?s_z=n_q_MF-RHT200) |
-| 11 | 160kΩ resistor (1%) | 1 | $0.10 | $0.10 | [link](https://www.taydaelectronics.com/resistor-160k-ohm-1-4w-1-metal-film-pkg-of-10.html) |
-| 12 | Capacitors | 4 | $0.15 | $0.60 | [link](https://www.taydaelectronics.com/58799-dup-47-uf-63v-105c-aluminum-radial-electrolytic-capacitor.html) |
-| 13 | 9-pin headers | 2 | $0.30 | $0.60 | [link](https://www.pololu.com/product/4269) |
-| | **Total** | **19** | | **$41.55 USD** | |
+| Product | Qty | Price (USD) | Vendor |
+| :--- | :---: | ---: | :--- |
+| ESP32-S3-DevKitC-1 (44-pin, N8R2) | 1 | $6.90 | [AliExpress](https://www.aliexpress.com/item/1005006737960797.html) |
+| MAX98357A I2S 3W Mono Amplifier | 2 | $3.08 | [AliExpress](https://www.aliexpress.com/item/1005007003802663.html) |
+| 4-Ohm 3W Speakers | 2 | $2.42 | [AliExpress](https://www.aliexpress.com/w/wholesale-3W-4-Ohm-3070-enclosed-speaker-pair.html) |
+| Outemu MX Linear Red Switches (10-pack) | 7 | $3.27 | [AliExpress](https://www.aliexpress.com/w/wholesale-MX-linear-red-switches-10pcs.html) |
+| 1u MX Blank PBT Keycaps (10-pack) | 7 | $3.69 | [AliExpress](https://www.aliexpress.com/w/wholesale-1u-MX-keycaps-10pcs.html) |
+| 0.96" SSD1306 128×64 I2C OLED Display | 1 | $2.45 | [AliExpress](https://www.aliexpress.com/w/wholesale-0.96-inch-OLED-SSD1306-I2C-128x64.html) |
+| KY-023 Dual-Axis Joystick Module w/ Switch | 1 | $1.39 | [AliExpress](https://www.aliexpress.com/w/wholesale-KY-023-joystick-module.html) |
+| EC11 5-Pin Rotary Encoder w/ Switch | 1 | $2.29 | [AliExpress](https://www.aliexpress.com/w/wholesale-EC11-rotary-encoder-20mm-D-shaft.html) |
+| 6×6×7 mm Tactile Push Buttons (50-pack) | 3 | $2.37 | [AliExpress](https://www.aliexpress.com/w/wholesale-6x6x7mm-tactile-push-button-switch.html) |
+| 5 mm Red LEDs (100-pack) | 3 | $2.13 | [AliExpress](https://www.aliexpress.com/w/wholesale-5mm-red-LED-diode-100pcs.html) |
+| 1/4W 1% Resistor Kit (3×220Ω, 1×15kΩ, 1×4.7kΩ) | 5 | $2.99 | [AliExpress](https://www.aliexpress.com/w/wholesale-1-4W-metal-film-resistor-kit-300pcs.html) |
+| 2.54 mm 40-Pin Male & Female Header Kit | 1 kit | $2.08 | [AliExpress](https://www.aliexpress.com/w/wholesale-2.54mm-40-pin-female-male-header-kit.html) |
+| 2.54 mm Dupont F-F Jumper Wires (40-pack) | 1 set | $1.81 | [AliExpress](https://www.aliexpress.com/w/wholesale-40pcs-female-to-female-dupont-jumper-wire.html) |
+| M3 × 12 mm Socket Head Screws (Allowance) | 6 | $1.23 | [AliExpress](https://www.aliexpress.com/w/wholesale-M3x12mm-socket-head-screw-20pcs.html) |
+| JZC-S3 Rev B 2-Layer PCB 174×102 mm (1/5 share, Allowance) | 1 | $2.52 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| PLA Filament / 3D-Printed Enclosure (~100 g, Allowance) | 1 set | $2.00 | Local 3D Print |
+| **Parts Subtotal** | | **$42.62** | **AliExpress + JLCPCB + Local** |
+| Shipping Reserve (JLCPCB Global Standard; AliExpress Free) | | $10.00 | [JLCPCB](https://cart.jlcpcb.com/quote) |
+| Tax Reserve (13% HST on AliExpress items) | | $4.95 | Estimated Tax |
+| **Total (Single-Unit Basis)** | | **$57.57** | **All Vendors** |
+
