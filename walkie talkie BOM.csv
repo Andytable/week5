@@ -1,0 +1,21 @@
+Product,Qty,Price (USD),Vendor
+ESP32-S3-DevKitC-1,1,$6.90,AliExpress
+MAX98357A I2S Mono Amp,2,$3.08,AliExpress
+4-Ohm 3W Speakers,2,$2.42,AliExpress
+MX Key Switches,7,$3.27,AliExpress
+MX Keycaps,7,$3.69,AliExpress
+0.96" SSD1306 I2C OLED,1,$2.45,AliExpress
+KY-023 Joystick Module,1,$1.39,AliExpress
+EC11 Rotary Encoder,1,$2.29,AliExpress
+6x6x7mm Tactile Buttons,3,$2.37,AliExpress
+5mm Red LEDs,3,$2.13,AliExpress
+1/4W Resistor Kit (220R/15k/4.7k),5,$2.99,AliExpress
+2.54mm Male & Female Header Kit,1,$2.08,AliExpress
+Dupont F-F Jumper Wires,1,$1.81,AliExpress
+M3x12mm Screws,6,$1.23,AliExpress
+2-Layer PCB 174x102mm (1/5 share),1,$2.52,JLCPCB
+PLA Enclosure Print (~100g),1,$2.00,Local 3D Print
+Parts Subtotal,,$42.62,
+Shipping Reserve (Global Standard),,$10.00,JLCPCB
+Tax Reserve (13% HST),,$4.95,
+Total,,$57.57,
