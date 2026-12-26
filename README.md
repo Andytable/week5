@@ -8,19 +8,30 @@ so right now it can only play out.
 
 ## Bill of Materials (BOM)
 
-| # | Component | Qty | Est. Unit (USD) | Est. Total (USD) | Online Link |
-| :-: | :--- | :-: | :-: | :-: | :-: |
-| 1 | ESP32-S3 development board | 1 | $5.50 | $5.50 | [link](https://www.adafruit.com/product/5364) |
-| 2 | INMP441 microphone module | 1 | $2.00 | $2.00 | [link](https://www.amazon.com/dp/B0C1C64R8S?th=1) |
-| 3 | MAX9814 microphone amplifier | 1 | $3.00 | $3.00 | [link](https://www.adafruit.com/product/1713) |
-| 4 | Audio amplifier module (MAX98357A) | 1 | $2.50 | $2.50 | [link](https://www.adafruit.com/product/3006) |
-| 5 | 3W speaker | 1 | $2.50 | $2.50 | [link](https://www.adafruit.com/product/1314) |
-| 6 | Pololu S13V30F5 voltage regulator | 1 | $14.95 | $14.95 | [link](https://www.pololu.com/product/4082) |
-| 7 | NiMH battery pack | 1 | $8.00 | $8.00 | [link](https://www.pololu.com/product/2221) |
-| 8 | Nidec CAS-120A1 switch | 1 | $0.80 | $0.80 | [link](https://www.lcsc.com/product-detail/C22401620.html?s_z=n_q_CAS-120A1) |
-| 9 | Push buttons | 2 | $0.25 | $0.50 | [link](https://www.adafruit.com/product/367) |
-| 10 | MF-RHT200 resettable fuse | 1 | $0.50 | $0.50 | [link](https://www.lcsc.com/product-detail/C3762533.html?s_z=n_q_MF-RHT200) |
-| 11 | 160kΩ resistor (1%) | 1 | $0.10 | $0.10 | [link](https://www.taydaelectronics.com/resistor-160k-ohm-1-4w-1-metal-film-pkg-of-10.html) |
-| 12 | Capacitors | 4 | $0.15 | $0.60 | [link](https://www.taydaelectronics.com/58799-dup-47-uf-63v-105c-aluminum-radial-electrolytic-capacitor.html) |
-| 13 | 9-pin headers | 2 | $0.30 | $0.60 | [link](https://www.pololu.com/product/4269) |
-| | **Total** | **19** | | **$41.55 USD** | |
+Product|Qty|Price (USD)|Vendor
+---|---|---|---
+ESP32-DevKitC V4 38-Pin CP2102 Type-C|1|$4.60|AliExpress
+MAX98357A Mono I2S Amp|1|$1.54|AliExpress
+ICS-43434 I2S MEMS Microphone (1x06 breakout)|1|$6.75|AliExpress
+TPS63070 5V 2A Automatic Buck-Boost Module (replaces Pololu S13V30F5)|1|$2.85|AliExpress
+MCP1700-3302E/TO 3.3V LDO (TO-92 10 pcs)|1|$3.29|AliExpress
+JST XH 4-Pin Right-Angle Header + Plug + Contacts Kit (40 sets)|1|$3.13|AliExpress
+Radial Through-Hole PTC Resettable Fuse (Allowance)|1|$1.00|AliExpress
+1206 600-Ohm Ferrite Bead (Allowance)|1|$0.80|AliExpress
+2.2uF 16V X7R 0805 Cap (Allowance)|2|$0.30|AliExpress
+47uF 10V+ Radial Electrolytic Cap (Allowance)|1|$0.35|AliExpress
+160k Ohm 1% Axial Resistor (Allowance)|1|$0.15|AliExpress
+Mini SPDT Slide Switch (replaces CAS-120TA; Allowance)|1|$1.00|AliExpress
+6x6x4.3mm 4-Pin Tactile Switch (20 pcs; B3F-1000 footprint)|1|$2.04|AliExpress
+2.54mm 40-Pin Male Header Strips (10 pcs)|1|$2.08|AliExpress
+8-Ohm 2W 28mm Speaker (2 pcs) + XT30U (Allowance)|1|$4.21|AliExpress
+Switched 4xAA Battery Holder|1|$2.50|AliExpress
+IKEA LADDA HR06 1900mAh AA NiMH (4-pack)|4|$4.18|IKEA
+Rev B Carrier PCB 116x84mm (1/5 share)|1|$1.74|JLCPCB
+PLA Enclosure Print (~100g; Allowance)|1|$2.00|Local 3D Print
+M1 Alternate Digital Mic|0|$0.00|DNP
+U3 MAX9814 Analog Mic|0|$0.00|DNP
+Parts Subtotal||$44.51|
+Shipping Reserve (JLCPCB $10.00; AliExpress Free; IKEA Pickup)||$10.00|
+Tax Reserve (13% HST)||$5.30|
+Estimated Total (Single-Unit Basis)||$59.81|
